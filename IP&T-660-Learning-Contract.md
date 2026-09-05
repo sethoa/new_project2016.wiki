@@ -22,7 +22,7 @@ The Systems Thinker perspective is especially valuable because a computer progra
 
 Becoming more systematic in how I approach programming will therefore help me become a better problem solver, instructional designer, researcher, and developer.
 
-**## What**
+## What
 
 Based on my initial review of how introductory programming is commonly organized, I need to develop the following areas during this phase:
 
